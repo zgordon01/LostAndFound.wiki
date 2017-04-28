@@ -1,1 +1,9 @@
 Welcome to the LostAndFound wiki!
+
+# Thoughts moving forward
+* An [issue](https://github.com/zgordon01/LostAndFound/issues/1) was created for being able to record items reported as lost.
+* SSL - a must 
+* Add search functionality to most or all fields
+* Consider looking into
+    * Adding a search engine such as [Solr](http://lucene.apache.org/solr/) or Elasticsearch. Might not be necessary when first deployed, but will decrease search times as data size increases. At least worth looking into! 
+    * Provide additional backups on top of IT backups?
